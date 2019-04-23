@@ -1,0 +1,1 @@
+需要在spec 加入 hostNetwork:true
