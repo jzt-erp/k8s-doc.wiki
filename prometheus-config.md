@@ -7,3 +7,6 @@ volumes:
   configMap:
     name: grafana-config
 ```
+
+"persistentVolumeClaim":
+              "claimName": "prometheus-local-claim"
