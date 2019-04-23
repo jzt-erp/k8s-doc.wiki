@@ -9,4 +9,4 @@ volumes:
 ```
 
 "persistentVolumeClaim":
-              "claimName": "prometheus-local-claim"
+              {"claimName": "prometheus-local-claim"}
